@@ -12,8 +12,6 @@
 - 🐍 **Learning Python** (and ready for more coding adventures!)
 - 🤖 **Project:** Creator of a Miku Discord bot that chats with my friends
 - ✈️ **Plane Copilot:** Yes, I’ve flown a plane before!
-- 🧠 **AI Fan:** I love exploring how AI powers automation and shapes our world
-- 🤝 **Friends:** Lucky to have a supportive crew around me
 
 ---
 
@@ -36,7 +34,7 @@
 
 - I’ve actually been a **copilot in a real plane**!
 - I’m an early college student, always curious and always learning.
-- I dream of building cool things with AI and automation.
+- I dream of building cool things with automation.
 
 ---
 
@@ -55,14 +53,9 @@
 - Aviation enthusiast ✈️
 - Building Discord bots 🤖
 - Hanging out with friends 👨‍👩‍👧‍👦
-- Thinking about the future of AI 🤔
 
 ---
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=00BFFF&center=true&vCenter=true&width=435&lines=Thanks+for+stopping+by!+%F0%9F%91%8B;Let's+code%2C+fly%2C+and+learn+together!+%E2%9C%88%EF%B8%8F%F0%9F%92%BB" alt="Typing SVG" />
 </p>md…]()
-
-TheGreatestCoderThatEverLived/TheGreatestCoderThatEverLived is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
