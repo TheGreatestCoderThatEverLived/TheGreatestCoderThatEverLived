@@ -1,61 +1,95 @@
+## My Skills:
 
-<h1 align="center">Hi, I'm Prem! 👋</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=00BFFF&center=true&vCenter=true&width=435&lines=High+School+Student+%F0%9F%8F%AB;Aspiring+Coder+%F0%9F%92%BB;Python+Beginner+%F0%9F%90%8D;AI+Enthusiast+%F0%9F%A4%96;Plane+Copilot+%E2%9C%88%EF%B8%8F;Discord+Bot+Maker+%F0%9F%92%AC;Early+College+Explorer+%F0%9F%98%8E" alt="Typing SVG" />
-</p>
-
----
-
-### 🚀 About Me
-
-- 🏫 **High school student** at Early College
-- 🐍 **Learning Python** (and ready for more coding adventures!)
-- 🤖 **Project:** Creator of a Miku Discord bot that chats with my friends
-- ✈️ **Plane Copilot:** Yes, I’ve flown a plane before!
-
----
-
-### 🔗 Connect with Me
-
-- 🗨️ **Discord:** `prem_4210`
-- 💬 DM me if you want to chat about bots, planes, or coding!
-
----
-
-### 🌟 My Favorite Project
-
-> **Miku Discord Bot**  
-> A chatbot for my server that brings smiles and conversation.  
-> *(Ask me about how I built it!)*
-
----
-
-### ✈️ Fun Facts
-
-- I’ve actually been a **copilot in a real plane**!
-- I’m an early college student, always curious and always learning.
-- I dream of building cool things with automation.
-
----
-
-### ⚡ Badges & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheGreatestCoderThatEverLived&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TheGreatestCoderThatEverLived&theme=tokyonight" alt="GitHub Streak" />
-  <img src="https://github-profile-trophy.vercel.app/?username=TheGreatestCoderThatEverLived&theme=onestar&no-frame=true&row=1&column=7&margin-w=20&margin-h=15" alt="Trophies" />
-</p>
-
----
-
-### 🚁 Hobbies
-
-- Aviation enthusiast ✈️
-- Building Discord bots 🤖
-- Hanging out with friends 👨‍👩‍👧‍👦
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=00BFFF&center=true&vCenter=true&width=435&lines=Thanks+for+stopping+by!+%F0%9F%91%8B;Let's+code%2C+fly%2C+and+learn+together!+%E2%9C%88%EF%B8%8F%F0%9F%92%BB" alt="Typing SVG" />
-</p>md…]()
+![GDScript](https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![MicroPython](https://img.shields.io/badge/micropython-%232B2728.svg?style=for-the-badge&logo=micropython&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Scratch](https://img.shields.io/badge/Scratch-%23FF6600.svg?style=for-the-badge&logo=scratch&logoColor=white)
+![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515)
+![Shakespeare](https://img.shields.io/badge/Shakespeare-%23AD1457.svg?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-%232E7D32.svg?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-%232E7D32.svg?style=for-the-badge&logo=powershell&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![pipx](https://img.shields.io/badge/pipx-%232CFFAA.svg?style=for-the-badge&logo=pipx&logoColor=black)
+![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-%23D97757.svg?style=for-the-badge&logo=claudecode&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-%235786FE.svg?style=for-the-badge&logo=deepseek&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-%238957E5.svg?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Google Deepmind](https://img.shields.io/badge/deepmind-%234285F4.svg?style=for-the-badge&logo=deepmind&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/google%20gemini-%238E75B2.svg?style=for-the-badge&logo=google%20gemini&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/huggingface-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=white)
+![MistralAI](https://img.shields.io/badge/mistralai-%23FA520F.svg?style=for-the-badge&logo=mistralai&logoColor=white)
+![Ollama](https://img.shields.io/badge/ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Github Pages](https://img.shields.io/badge/github_pages-%23222222.svg?style=for-the-badge&logo=githubpages&logoColor=white&logoSize=auto)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Dropbox](https://img.shields.io/badge/Dropbox-%233B4D98.svg?style=for-the-badge&logo=Dropbox&logoColor=white)
+![Google Drive](https://img.shields.io/badge/Google%20Drive-%234285F4.svg?style=for-the-badge&logo=googledrive&logoColor=white)
+![iCloud](https://img.shields.io/badge/icloud-%233693F3.svg?style=for-the-badge&logo=icloud&logoColor=white)
+![GNOME Terminal](https://img.shields.io/badge/gnometerminal-%23ffffff.svg?style=for-the-badge&logo=gnometerminal&logoColor=%23241F31)
+![Debian](https://img.shields.io/badge/Debian-%23D70A53.svg?style=for-the-badge&logo=debian&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-%23294172.svg?style=for-the-badge&logo=fedora&logoColor=white)
+![Kali](https://img.shields.io/badge/Kali-%23268BEE.svg?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Kubuntu](https://img.shields.io/badge/KUbuntu-%230079C1.svg?style=for-the-badge&logo=kubuntu&logoColor=white)
+![Lineageos](https://img.shields.io/badge/lineageos-%23167C80.svg?style=for-the-badge&logo=lineageos&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-%2387CF3E.svg?style=for-the-badge&logo=Linux%20Mint&logoColor=white)
+![Lubuntu](https://img.shields.io/badge/Lubuntu-%230065C2.svg?style=for-the-badge&logo=lubuntu&logoColor=white)
+![macOS](https://img.shields.io/badge/mac%20os-%23000000.svg?style=for-the-badge&logo=macos&logoColor=F0F0F0&logoSize=auto)
+![Manjaro](https://img.shields.io/badge/Manjaro-%2335BF5C.svg?style=for-the-badge&logo=Manjaro&logoColor=white)
+![Tails](https://img.shields.io/badge/tails-%2356347C.svg?style=for-the-badge&logo=tails&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)
+![GNOME](https://img.shields.io/badge/GNOME-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=white)
+![Hyprland](https://img.shields.io/badge/Hyprland-%2358E1FF.svg?style=for-the-badge&logo=hyprland&logoColor=black)
+![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-%231D99F3.svg?style=for-the-badge&logo=kdeplasma&logoColor=white)
+![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/raspberrypi-%23A22846.svg?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Tinkercad](https://img.shields.io/badge/Tinkercad-%231477D1.svg?style=for-the-badge&logo=tinkercad&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/google_earth_engine-%234285F4.svg?style=for-the-badge&logo=googleearthengine&logoColor=white)
+![Google](https://img.shields.io/badge/google-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white)
+![Google Chrome](https://img.shields.io/badge/Google%20Chrome-%234285F4.svg?style=for-the-badge&logo=GoogleChrome&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-%2334A853.svg?style=for-the-badge&logo=googlesheets&logoColor=white)
+![LibreOffice](https://img.shields.io/badge/LibreOffice-%2318A303.svg?style=for-the-badge&logo=LibreOffice&logoColor=white)
+![Duolingo](https://img.shields.io/badge/Duolingo-%234DC730.svg?style=for-the-badge&logo=Duolingo&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
+![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)
+![Messenger](https://img.shields.io/badge/Messenger-%2300B2FF.svg?style=for-the-badge&logo=messenger&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white)
+![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)
+![Zoom](https://img.shields.io/badge/Zoom-%232D8CFF.svg?style=for-the-badge&logo=zoom&logoColor=white)
+![Spotify](https://img.shields.io/badge/Spotify-%231ED760.svg?style=for-the-badge&logo=spotify&logoColor=white)
+![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
+![Godot Engine](https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white)
+![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white)
+![Roblox](https://img.shields.io/badge/Roblox-%230a0b0b.svg?style=for-the-badge&logo=Roblox&logoColor=white)
+![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
+![Playstation4](https://img.shields.io/badge/playstation4-%23003791.svg?style=for-the-badge&logo=playstation4&logoColor=white)
+![Fortnite](https://img.shields.io/badge/Fortnite-%237B2FBE.svg?style=for-the-badge&logo=epicgames&logoColor=white)
+![Team Fortress 2](https://img.shields.io/badge/Team%20Fortress%202-%23B8383B.svg?style=for-the-badge&logo=steam&logoColor=white)
+![Among Us](https://img.shields.io/badge/Among%20Us-%23C51111.svg?style=for-the-badge)
+![Kerbal Space Program](https://img.shields.io/badge/Kerbal%20Space%20Program-%2300695C.svg?style=for-the-badge)
+![Garry's Mod](https://img.shields.io/badge/Garry%27s%20Mod-%231565C0.svg?style=for-the-badge&logo=steam&logoColor=white)
+![GTA V](https://img.shields.io/badge/GTA%20V-%232E7D32.svg?style=for-the-badge)
+![Doom](https://img.shields.io/badge/Doom-%23B71C1C.svg?style=for-the-badge)
+![Portal](https://img.shields.io/badge/Portal-%230097A7.svg?style=for-the-badge&logo=steam&logoColor=white)
+![Pac-Man](https://img.shields.io/badge/Pac--Man-%23F9A825.svg?style=for-the-badge)
+![Pong](https://img.shields.io/badge/Pong-%23000000.svg?style=for-the-badge)
+![Snake](https://img.shields.io/badge/Snake-%23388E3C.svg?style=for-the-badge)
+![Flappy Bird](https://img.shields.io/badge/Flappy%20Bird-%237CB342.svg?style=for-the-badge)
+![Minesweeper](https://img.shields.io/badge/Minesweeper-%23616161.svg?style=for-the-badge)
+![Wordle](https://img.shields.io/badge/Wordle-%236AAA64.svg?style=for-the-badge)
+![Apple](https://img.shields.io/badge/Apple-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
+![ASUS](https://img.shields.io/badge/asus-%23000080.svg?style=for-the-badge&logo=asus&logoColor=white)
+![Slack](https://img.shields.io/badge/slack-%234A154B.svg?style=for-the-badge&logo=slack&logoColor=white)
+![Xbox](https://img.shields.io/badge/Xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
+![Minecraft](https://img.shields.io/badge/Minecraft-%2362B47A.svg?style=for-the-badge&logo=minecraft&logoColor=white)
+![LEGO](https://img.shields.io/badge/LEGO-%23FFCF00.svg?style=for-the-badge&logo=lego&logoColor=black)
+![Google Maps](https://img.shields.io/badge/Google%20Maps-%234285F4.svg?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Google Calendar](https://img.shields.io/badge/Google%20Calendar-%234285F4.svg?style=for-the-badge&logo=googlecalendar&logoColor=white)
+![Google Docs](https://img.shields.io/badge/Google%20Docs-%234285F4.svg?style=for-the-badge&logo=googledocs&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Pokemon](https://img.shields.io/badge/Pokemon-%23FFCB05.svg?style=for-the-badge&logo=pokemon&logoColor=3B4CCA)
