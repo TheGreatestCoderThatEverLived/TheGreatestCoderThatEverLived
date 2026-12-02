@@ -1,3 +1,22 @@
+# Hey, I am The_Avaitor
+<sub> That's my online alias if you didn't notice</sub>
+
+I am a dual-enrolled high school student,
+
+I like planes and pretty much anything that moves that is made by man
+I also like biology and science in general, uuh
+
+I use Arch btw(daily driver)
+
+I can be pinged on Discord, Insta, or messages, but good luck finding it(it won't be hard)
+
+
+
+
+
+
+
+
 ## My Skills:
 
 ![GDScript](https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white)
